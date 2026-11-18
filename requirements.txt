@@ -1,0 +1,5 @@
+﻿# ShopSense Python Dependencies
+# Additional packages will be added during development.
+
+jupyterlab==4.6.6
+ipykernel

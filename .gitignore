@@ -1,0 +1,34 @@
+﻿# Virtual Environment
+.venv/
+
+# Caches
+.cache/
+.jupyter/
+.ipython/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/
+data/processed/
+data/splits/
+
+# Saved models
+models/
+
+# Large experiment artifacts
+experiments/artifacts/
+experiments/checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
