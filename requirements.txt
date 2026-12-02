@@ -1,5 +1,25 @@
-﻿# ShopSense Python Dependencies
-# Additional packages will be added during development.
+# ShopSense Python dependencies (Python 3.11)
+# Unpinned because the original local environment was not exported as a lockfile.
+# A successful end-to-end clean installation has not been verified.
 
-jupyterlab==4.6.6
+# Application and analysis
+streamlit
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+
+# Lexical and semantic retrieval
+bm25s
+sentence-transformers
+torch
+
+# Attribute and learning-to-rank experiments
+spacy
+lightgbm
+pyarrow
+
+# Notebook environment
+jupyterlab
 ipykernel
